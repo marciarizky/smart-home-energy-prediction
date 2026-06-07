@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -216,3 +217,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+.env
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+.DS_Store
+>>>>>>> be346c8 (Initial commit - Smart Home Energy Prediction Project)
